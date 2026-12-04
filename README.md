@@ -89,7 +89,7 @@ SkillRadar provides an interactive web dashboard for discovering job opportuniti
 
 ### Email Alerts
 
-![Email Alerts](images/Email Alerts.jpeg)
+!![Email Alerts](images/Email%20Alerts.jpeg)
 
 ---
 
@@ -99,8 +99,8 @@ The Power BI dashboard transforms processed job-market data into actionable insi
 
 ### Market Overview
 
-![Market Overview](images/Market overview.jpeg)
-
+![Market Overview](images/Market%20overview.jpeg)
+git add README.md
 ### Skills Demand Analysis
 
 ![Skills Analysis](images/skills.jpeg)
