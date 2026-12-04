@@ -1,0 +1,9 @@
+.env
+*.env
+user_skills.json
+job_alerts.json
+seen_jobs.json
+title_skills_cache.json
+__pycache__/
+.venv/
+.venv-*/
