@@ -89,7 +89,7 @@ SkillRadar provides an interactive web dashboard for discovering job opportuniti
 
 ### Email Alerts
 
-!![Email Alerts](images/Email%20Alerts.jpeg)
+!![Email Alerts](images/Email%20Alert.jpeg)
 
 ---
 
