@@ -11,11 +11,9 @@ The platform combines automated job scraping, Databricks-based data processing, 
 
 <p align="center">   <img src="images/Infographics.png" alt="SkillRadar Project Preview" width="100%"> </p>
 ---
-### 🎯 Live Demo
-
-[![Live Demo](https://verbalize-sincerity-vocalist.ngrok-free.dev)]
+### Live Demo
+[https://verbalize-sincerity-vocalist.ngrok-free.dev/](https://verbalize-sincerity-vocalist.ngrok-free.dev/)
 ---
-
 ### Telegram Bot
 [https://t.me/SkillRadar14](https://t.me/SkillRadar14)
 ---
