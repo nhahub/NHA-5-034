@@ -13,7 +13,7 @@ The platform combines automated job scraping, Databricks-based data processing, 
 ---
 ### Live Demo
 [https://verbalize-sincerity-vocalist.ngrok-free.dev/](https://verbalize-sincerity-vocalist.ngrok-free.dev/)
----
+
 ### Telegram Bot
 [https://t.me/SkillRadar14](https://t.me/SkillRadar14)
 ---
