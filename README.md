@@ -10,7 +10,7 @@ The platform combines automated job scraping, Databricks-based data processing, 
 <!-- PROJECT HERO IMAGE -->
 
 <p align="center">   <img src="images/Infographics.png" alt="SkillRadar Project Preview" width="100%"> </p>
----
+
 ### Live Demo
 [https://verbalize-sincerity-vocalist.ngrok-free.dev/](https://verbalize-sincerity-vocalist.ngrok-free.dev/)
 
